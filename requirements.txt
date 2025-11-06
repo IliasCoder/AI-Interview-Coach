@@ -1,0 +1,12 @@
+streamlit==1.28.0
+openai-whisper==20230918
+transformers==4.35.0
+torch==2.1.0
+opencv-python==4.8.1
+deepface==0.079
+librosa==0.10.1
+soundfile==0.12.1
+plotly==5.17.0
+pandas==2.1.3
+numpy==1.24.3
+Pillow==10.1.0
